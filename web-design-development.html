@@ -2,892 +2,312 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Web Design &amp; Development Services | G7 Digital Marketing</title>
-
-  <meta name="description" content="G7 Digital Marketing offers responsive website design, business website development, landing pages, e-commerce websites and SEO-friendly web development.">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Web Design &amp; Development Agency in Punjab | Fast Business Websites | G7 Digital Marketing</title>
+  <meta name="description" content="Mobile-first business websites, landing pages, and e-commerce builds by G7 Digital Marketing. Engineered for speed, Core Web Vitals, technical SEO, and lead conversion.">
   <meta name="robots" content="index, follow">
-
   <link rel="canonical" href="https://gouravkapoor4472-boop.github.io/g7digitalmarketing/web-design-development.html">
 
-  <meta property="og:title" content="Web Design &amp; Development | G7 Digital Marketing">
-  <meta property="og:description" content="Create a professional, responsive and user-friendly website with G7 Digital Marketing.">
+  <meta property="og:title" content="Web Design & Development | G7 Digital Marketing">
+  <meta property="og:description" content="Fast, modern, SEO-ready websites built to turn visitors into enquiries and customers across Punjab, India.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gouravkapoor4472-boop.github.io/g7digitalmarketing/web-design-development.html">
+  <meta property="og:image" content="https://gouravkapoor4472-boop.github.io/g7digitalmarketing/assets/images/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Web Design & Development | G7 Digital Marketing">
+  <meta name="twitter:description" content="Responsive, conversion-focused websites and landing pages engineered for speed and clarity.">
+  <meta name="twitter:image" content="https://gouravkapoor4472-boop.github.io/g7digitalmarketing/assets/images/og-cover.jpg">
 
   <link rel="icon" href="./logo.png" type="image/png">
-
-  <style>
-    :root {
-      --dark: #101828;
-      --dark-light: #18253b;
-      --green: #19c37d;
-      --green-light: #e9fbf2;
-      --text: #344054;
-      --muted: #667085;
-      --white: #ffffff;
-      --border: #e7ebf0;
-      --light: #f7f9fc;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 95px;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--text);
-      line-height: 1.7;
-      background: var(--white);
-    }
-
-    a {
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1120px, 90%);
-      margin: 0 auto;
-    }
-
-    /* Navigation */
-    .navbar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-inner {
-      min-height: 82px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 25px;
-    }
-
-    .logo {
-      display: inline-flex;
-      align-items: center;
-      flex-shrink: 0;
-    }
-
-    .logo img {
-      height: 56px;
-      width: auto;
-      display: block;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      gap: 23px;
-      flex-wrap: wrap;
-    }
-
-    .nav-links a {
-      color: var(--dark);
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .nav-links a:hover {
-      color: #07945b;
-    }
-
-    .nav-links .nav-cta {
-      padding: 10px 17px;
-      background: var(--green);
-      color: var(--dark);
-      border-radius: 8px;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 95px 0;
-      color: var(--white);
-      background:
-        radial-gradient(ellipse at 85% 15%, #25463f 0%, transparent 36%),
-        linear-gradient(135deg, #101828, #172b3b);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      align-items: center;
-      gap: 55px;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      padding: 7px 13px;
-      margin-bottom: 22px;
-      color: #a8f0cd;
-      background: rgba(25, 195, 125, 0.12);
-      border: 1px solid rgba(25, 195, 125, 0.3);
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    h1 {
-      margin-bottom: 23px;
-      font-size: clamp(36px, 5vw, 57px);
-      line-height: 1.12;
-      letter-spacing: -1.5px;
-    }
-
-    .hero h1 span {
-      color: var(--green);
-    }
-
-    .hero p {
-      max-width: 620px;
-      margin-bottom: 30px;
-      color: #d0d8e3;
-      font-size: 17px;
-    }
-
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 14px 21px;
-      border-radius: 8px;
-      font-weight: 700;
-      transition: transform 0.2s;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
-
-    .btn-primary {
-      background: var(--green);
-      color: #10251b;
-    }
-
-    .btn-secondary {
-      color: var(--white);
-      border: 1px solid #637184;
-    }
-
-    .hero-card {
-      padding: 32px;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 20px;
-    }
-
-    .hero-card h2 {
-      margin: 0 0 18px;
-      color: var(--white);
-      font-size: 23px;
-    }
-
-    .check-list {
-      list-style: none;
-    }
-
-    .check-list li {
-      padding: 12px 0;
-      color: #e4eaf0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .check-list li:last-child {
-      border-bottom: 0;
-    }
-
-    .check {
-      margin-right: 10px;
-      color: var(--green);
-      font-weight: 800;
-    }
-
-    /* Common sections */
-    .section {
-      padding: 85px 0;
-    }
-
-    .section-light {
-      background: var(--light);
-    }
-
-    .section-heading {
-      max-width: 720px;
-      margin: 0 auto 42px;
-      text-align: center;
-    }
-
-    .section-label {
-      color: #07945b;
-      font-size: 13px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 1.2px;
-    }
-
-    h2 {
-      margin: 12px 0 16px;
-      color: var(--dark);
-      font-size: clamp(28px, 3.5vw, 39px);
-      line-height: 1.25;
-      letter-spacing: -0.7px;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-    }
-
-    .intro {
-      max-width: 850px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .intro p {
-      margin-bottom: 15px;
-      color: var(--muted);
-    }
-
-    /* Services */
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .card {
-      padding: 28px;
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 14px 35px rgba(16, 24, 40, 0.07);
-    }
-
-    .icon-box {
-      display: grid;
-      place-items: center;
-      width: 48px;
-      height: 48px;
-      margin-bottom: 20px;
-      color: #087848;
-      background: var(--green-light);
-      border-radius: 12px;
-      font-size: 19px;
-      font-weight: 800;
-    }
-
-    .card h3 {
-      margin-bottom: 10px;
-      color: var(--dark);
-      font-size: 19px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    /* Benefits */
-    .benefit-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .benefit {
-      display: flex;
-      align-items: flex-start;
-      gap: 15px;
-      padding: 24px;
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-    }
-
-    .benefit .icon-box {
-      flex-shrink: 0;
-      margin: 0;
-    }
-
-    .benefit h3 {
-      margin-bottom: 6px;
-      color: var(--dark);
-      font-size: 18px;
-    }
-
-    .benefit p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    /* Process */
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 20px;
-    }
-
-    .process-card {
-      padding: 25px 20px;
-      background: var(--light);
-      border-top: 3px solid var(--green);
-      border-radius: 0 0 12px 12px;
-    }
-
-    .process-number {
-      color: #07945b;
-      font-size: 14px;
-      font-weight: 800;
-    }
-
-    .process-card h3 {
-      margin: 12px 0 9px;
-      color: var(--dark);
-      font-size: 18px;
-    }
-
-    .process-card p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    /* FAQ */
-    .faq-list {
-      max-width: 850px;
-      margin: 0 auto;
-    }
-
-    .faq-item {
-      padding: 22px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .faq-item h3 {
-      margin-bottom: 9px;
-      color: var(--dark);
-      font-size: 18px;
-    }
-
-    .faq-item p {
-      color: var(--muted);
-    }
-
-    /* Contact */
-    .contact-section {
-      padding: 75px 0;
-      background: var(--dark);
-      color: var(--white);
-      text-align: center;
-    }
-
-    .contact-section h2 {
-      color: var(--white);
-    }
-
-    .contact-section p {
-      max-width: 650px;
-      margin: 0 auto 25px;
-      color: #d0d8e3;
-    }
-
-    .contact-buttons {
-      justify-content: center;
-    }
-
-    /* Footer */
-    .footer {
-      padding: 24px 0;
-      background: #0b1220;
-      color: #c4ccd7;
-      text-align: center;
-      font-size: 14px;
-    }
-
-    .footer a {
-      color: #a8f0cd;
-    }
-
-    /* Responsive */
-    @media (max-width: 850px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-55XDH9RT"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MN8DN8WH"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Web Design & Development",
+        "serviceType": "Business Websites, Landing Pages, E-Commerce & Website Redesign",
+        "description": "Custom mobile-first website design and front-end development with clean technical SEO, Core Web Vitals optimization, and lead capture workflows.",
+        "provider": {
+          "@type": "Organization",
+          "name": "G7 Digital Marketing",
+          "url": "https://gouravkapoor4472-boop.github.io/g7digitalmarketing/"
+        },
+        "areaServed": {"@type": "AdministrativeArea", "name": "Punjab, India"},
+        "url": "https://gouravkapoor4472-boop.github.io/g7digitalmarketing/web-design-development.html"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gouravkapoor4472-boop.github.io/g7digitalmarketing/"},
+          {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://gouravkapoor4472-boop.github.io/g7digitalmarketing/#services"},
+          {"@type": "ListItem", "position": 3, "name": "Web Design & Development", "item": "https://gouravkapoor4472-boop.github.io/g7digitalmarketing/web-design-development.html"}
+        ]
       }
-
-      .cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .process-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .nav-links {
-        gap: 14px;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .nav-inner {
-        flex-direction: column;
-        justify-content: center;
-        gap: 12px;
-        padding: 12px 0;
-      }
-
-      .logo img {
-        height: 48px;
-      }
-
-      .nav-links {
-        justify-content: center;
-        gap: 12px 18px;
-      }
-
-      .nav-links a {
-        font-size: 13px;
-      }
-
-      .hero {
-        padding: 60px 0;
-      }
-
-      .hero p {
-        font-size: 16px;
-      }
-
-      .hero-card {
-        padding: 24px;
-      }
-
-      .section {
-        padding: 60px 0;
-      }
-
-      .cards,
-      .benefit-grid,
-      .process-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .card {
-        padding: 24px;
-      }
-    }
-  </style>
+    ]
+  }
+  </script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Navigation -->
-  <header class="navbar">
-    <div class="container nav-inner">
-
-      <a class="logo" href="index.html#home" aria-label="G7 Digital Marketing Home">
-        <img src="./logo.png" alt="G7 Digital Marketing">
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-logo" href="index.html" aria-label="G7 Digital Marketing Home">
+        <img src="logo.png" alt="G7 Digital Marketing Agency" width="124" height="46">
       </a>
-
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html#home">Home</a>
-        <a href="index.html#services">Services</a>
-        <a href="#benefits">Benefits</a>
-        <a href="#process">Process</a>
-        <a href="#faq">FAQ</a>
-        <a class="nav-cta" href="#contact">Contact</a>
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Services <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="seo-services.html" role="menuitem"><strong>SEO Services</strong><span>Technical, local &amp; organic search growth</span></a>
+            <a href="web-design-development.html" role="menuitem"><strong>Web Design &amp; Development</strong><span>Fast, conversion-focused websites</span></a>
+            <a href="social-media-marketing.html" role="menuitem"><strong>Social Media Marketing</strong><span>Brand presence &amp; audience growth</span></a>
+            <a href="meta-ads.html" role="menuitem"><strong>Meta Ads Management</strong><span>Facebook &amp; Instagram lead campaigns</span></a>
+            <a href="google-ads.html" role="menuitem"><strong>Google Ads Management</strong><span>High-intent Search &amp; Display PPC</span></a>
+            <a href="content-marketing.html" role="menuitem"><strong>Content Marketing</strong><span>SEO copy, blogs &amp; brand storytelling</span></a>
+            <a href="ai-marketing-automation.html" role="menuitem"><strong>AI Marketing Automation</strong><span>WhatsApp, CRM &amp; lead follow-up systems</span></a>
+            <a href="email-marketing.html" role="menuitem"><strong>Email Marketing</strong><span>Lifecycle campaigns &amp; retention flows</span></a>
+          </div>
+        </div>
+        <a class="nav-link" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="blog/index.html">Blog</a>
+        <a class="nav-link" href="contact.html">Contact</a>
       </nav>
-
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="contact.html">Free 15-Min Strategy Call</a>
+        <button class="burger-btn" id="burgerBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="burger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-nav-list" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <button class="mobile-sub-toggle" type="button" aria-expanded="false" aria-controls="mobileServicesList">Services <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mobile-sub-links" id="mobileServicesList">
+          <a href="seo-services.html">SEO Services</a>
+          <a href="web-design-development.html">Web Design &amp; Development</a>
+          <a href="social-media-marketing.html">Social Media Marketing</a>
+          <a href="meta-ads.html">Meta Ads Management</a>
+          <a href="google-ads.html">Google Ads Management</a>
+          <a href="content-marketing.html">Content Marketing</a>
+          <a href="ai-marketing-automation.html">AI Marketing Automation</a>
+          <a href="email-marketing.html">Email Marketing</a>
+        </div>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About Us</a>
+        <a href="blog/index.html">Blog &amp; Guides</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a class="btn btn-primary" href="contact.html">Book Free 15-Minute Strategy Call</a>
+        <a class="btn btn-wa" href="https://wa.me/message/YISI4KQVCBLKN1" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
     </div>
   </header>
 
-  <main>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-hidden="true">/</li>
+        <li><a href="index.html#services">Services</a></li>
+        <li aria-hidden="true">/</li>
+        <li aria-current="page">Web Design &amp; Development</li>
+      </ol>
+    </div>
+  </nav>
 
-    <!-- Hero -->
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-inner">
         <div>
-          <span class="eyebrow">Creative Design &amp; Development</span>
-
-          <h1>Build a Website That Makes Your Business <span>Stand Out</span></h1>
-
-          <p>
-            Create a professional online presence with modern website
-            design and development. We focus on responsive layouts,
-            clear navigation, useful content and user-friendly experiences
-            designed around your business goals.
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Web Design &amp; Development</div>
+          <h1>Build a Fast, Credible Website That Converts Visitors Into <span class="accent">Real Enquiries</span></h1>
+          <p class="hero-lead">
+            Your website is the hub where every ad click, Google search, and social profile visitor decides whether to trust you. We design and engineer mobile-first websites structured for speed, SEO, and conversions.
           </p>
-
-          <div class="button-row">
-            <a class="btn btn-primary" href="#contact">Discuss Your Website</a>
-            <a class="btn btn-secondary" href="#services">Explore Our Services</a>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="contact.html">Book a Free 15-Minute Strategy Call</a>
+            <a class="btn btn-ghost-light" href="#deliverables">Explore Web Solutions</a>
+            <a class="btn btn-wa" href="https://wa.me/message/YISI4KQVCBLKN1" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
           </div>
         </div>
-
-        <div class="hero-card">
-          <h2>Web Solutions for Your Business</h2>
-          <ul class="check-list">
-            <li><span class="check">✓</span> Modern, professional design</li>
-            <li><span class="check">✓</span> Mobile-friendly layouts</li>
-            <li><span class="check">✓</span> Clear navigation and structure</li>
-            <li><span class="check">✓</span> SEO-friendly page foundations</li>
-            <li><span class="check">✓</span> User-focused website experience</li>
-          </ul>
-        </div>
-
+        <aside class="hero-panel">
+          <div class="hero-panel-head">
+            <span>Web Engineering Standards</span>
+            <span class="hero-panel-badge">Mobile-First &amp; SEO Ready</span>
+          </div>
+          <h2>Included in Every G7 Website Build</h2>
+          <ol class="system-list">
+            <li class="system-item"><span class="system-num">01</span><div><strong>Clean Editorial UI/UX</strong><small>Clear offer hierarchy, readable typography, and zero clutter.</small></div></li>
+            <li class="system-item"><span class="system-num">02</span><div><strong>Core Web Vitals Focus</strong><small>Lightweight CSS/JS, optimized images, and minimal layout shift.</small></div></li>
+            <li class="system-item"><span class="system-num">03</span><div><strong>SEO &amp; Schema Foundations</strong><small>Semantic headings, canonicals, sitemaps, and JSON-LD included.</small></div></li>
+            <li class="system-item"><span class="system-num">04</span><div><strong>Lead Capture &amp; Tracking</strong><small>Validated forms, WhatsApp integration, and GTM/GA4 events.</small></div></li>
+          </ol>
+        </aside>
       </div>
     </section>
 
-    <!-- Introduction -->
     <section class="section">
-      <div class="container intro">
-        <span class="section-label">Your Digital Foundation</span>
-        <h2>Web Design That Works for Your Business</h2>
-
-        <p>
-          Your website often gives potential customers their first
-          impression of your business. A clear layout, consistent
-          branding and useful information help visitors understand
-          what you offer and how to contact you.
-        </p>
-
-        <p>
-          G7 Digital Marketing focuses on building accessible,
-          responsive and easy-to-navigate websites. Each project
-          should support your business objectives and provide a
-          useful experience across desktop, tablet and mobile devices.
-        </p>
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Why Website Quality Matters</div>
+          <h2>What makes a business website perform in 2026?</h2>
+        </div>
+        <div class="aeo-answer-box">
+          <strong>Direct Answer</strong>
+          <p>A high-performing business website clearly explains what you do within five seconds, loads smoothly on mid-range mobile connections, answers common customer doubts, and gives visitors an effortless way to call, message on WhatsApp, or submit an enquiry form — while staying technically clean for Google and AI search engines.</p>
+        </div>
+        <p>Sending paid ads or SEO traffic to a slow, confusing website wastes marketing budget. At G7 Digital Marketing, we design every layout around conversion rate optimization (CRO) principles so your website earns trust immediately.</p>
       </div>
     </section>
 
-    <!-- Services -->
-    <section class="section section-light" id="services">
+    <section class="section section-alt" id="deliverables">
       <div class="container">
-
-        <div class="section-heading">
-          <span class="section-label">What We Build</span>
-          <h2>Our Web Design &amp; Development Services</h2>
-          <p>
-            Website solutions for businesses that want a clear,
-            professional and effective online presence.
-          </p>
+        <div class="section-head">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> What We Build</div>
+          <h2>Six web design and development solutions</h2>
         </div>
-
-        <div class="cards">
-
-          <article class="card">
-            <div class="icon-box">01</div>
-            <h3>Business Website Design</h3>
-            <p>
-              Present your business, services, brand identity and
-              contact information through a professional website.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="icon-box">02</div>
-            <h3>Responsive Web Design</h3>
-            <p>
-              Create layouts that adapt to different screen sizes
-              for a consistent experience on phones, tablets and desktops.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="icon-box">03</div>
-            <h3>E-commerce Websites</h3>
-            <p>
-              Organize online product listings and shopping journeys
-              to help customers explore products and make purchases.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="icon-box">04</div>
-            <h3>Landing Page Design</h3>
-            <p>
-              Build focused landing pages for specific services,
-              marketing campaigns, enquiries and business offers.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="icon-box">05</div>
-            <h3>Website Redesign</h3>
-            <p>
-              Refresh an existing website's layout, visual consistency,
-              content structure and navigation where needed.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="icon-box">06</div>
-            <h3>SEO-Friendly Development</h3>
-            <p>
-              Use meaningful headings, descriptive metadata,
-              crawlable links and clean page structure to support SEO.
-            </p>
-          </article>
-
+        <div class="grid-3">
+          <article class="card"><div class="card-index"><span class="card-num">01</span></div><h3>Business &amp; Service Websites</h3><p>Multi-page websites with dedicated service pages, clear trust signals, FAQs, and mobile-friendly enquiry flows.</p></article>
+          <article class="card"><div class="card-index"><span class="card-num">02</span></div><h3>High-Converting Landing Pages</h3><p>Focused campaign pages built specifically for Google Ads and Meta Ads traffic to improve lead quality and lower cost per enquiry.</p></article>
+          <article class="card"><div class="card-index"><span class="card-num">03</span></div><h3>E-Commerce Storefronts</h3><p>Clean product discovery, category filtering, mobile checkout UX, and fast product page templates designed for Indian shoppers.</p></article>
+          <article class="card"><div class="card-index"><span class="card-num">04</span></div><h3>Website Redesign &amp; Speed Upgrades</h3><p>Modernize outdated sites by fixing broken mobile layouts, removing bloated plugins, and upgrading copy and calls to action.</p></article>
+          <article class="card"><div class="card-index"><span class="card-num">05</span></div><h3>Technical SEO &amp; Schema Integration</h3><p>Proper heading hierarchy, clean URLs, metadata, XML sitemaps, Open Graph cards, and structured data wired from launch day.</p></article>
+          <article class="card"><div class="card-index"><span class="card-num">06</span></div><h3>Forms, WhatsApp &amp; Analytics Setup</h3><p>Connect enquiry forms to Google Sheets or CRM, add direct WhatsApp routing, and configure GA4/GTM conversion tracking.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- Benefits -->
-    <section class="section" id="benefits">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="section-label">Why Choose Good Web Design</span>
-          <h2>Benefits of a Professional Website</h2>
-          <p>
-            A well-planned website can help customers understand
-            your business and navigate your services with confidence.
-          </p>
+    <section class="section">
+      <div class="container editorial-split">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Problems We Fix</div>
+          <h2>Common website issues costing you leads</h2>
         </div>
-
-        <div class="benefit-grid">
-
-          <article class="benefit">
-            <div class="icon-box">01</div>
-            <div>
-              <h3>Professional Brand Image</h3>
-              <p>
-                Present your business with consistent colors,
-                typography, messaging and visual design.
-              </p>
-            </div>
-          </article>
-
-          <article class="benefit">
-            <div class="icon-box">02</div>
-            <div>
-              <h3>Mobile-Friendly Experience</h3>
-              <p>
-                Help visitors read content, navigate pages and
-                access important information on smaller screens.
-              </p>
-            </div>
-          </article>
-
-          <article class="benefit">
-            <div class="icon-box">03</div>
-            <div>
-              <h3>Clear Customer Journey</h3>
-              <p>
-                Guide visitors towards relevant services,
-                enquiry forms and contact information.
-              </p>
-            </div>
-          </article>
-
-          <article class="benefit">
-            <div class="icon-box">04</div>
-            <div>
-              <h3>SEO-Ready Structure</h3>
-              <p>
-                Build a useful foundation for search visibility
-                with descriptive content and accessible links.
-              </p>
-            </div>
-          </article>
-
+        <div class="editorial-list">
+          <div class="editorial-row"><span class="editorial-row-num">01</span><div><h3>Broken or cramped mobile screens</h3><p>Over 75% of local searches in Punjab happen on smartphones. We build mobile-first layouts with comfortable touch targets and zero horizontal scroll.</p></div></div>
+          <div class="editorial-row"><span class="editorial-row-num">02</span><div><h3>Unclear headlines and buried contact buttons</h3><p>Visitors should never hunt for what you offer or how to reach you. We structure crisp headlines and accessible CTAs throughout the buyer journey.</p></div></div>
+          <div class="editorial-row"><span class="editorial-row-num">03</span><div><h3>Heavy page builders slowing down load times</h3><p>Unnecessary animations, giant uncompressed images, and bloated scripts kill conversions. We optimize assets and code for fast rendering.</p></div></div>
         </div>
       </div>
     </section>
 
-    <!-- Process -->
-    <section class="section section-light" id="process">
+    <section class="section section-alt process-light">
       <div class="container">
-
-        <div class="section-heading">
-          <span class="section-label">Our Workflow</span>
-          <h2>How We Build Your Website</h2>
-          <p>
-            A structured process keeps the project organized
-            from initial planning through launch.
-          </p>
+        <div class="section-head">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Our Process</div>
+          <h2>From discovery call to live launch</h2>
         </div>
-
         <div class="process-grid">
-
-          <article class="process-card">
-            <span class="process-number">STEP 01</span>
-            <h3>Discovery &amp; Planning</h3>
-            <p>
-              Understand your business, target audience,
-              required pages and project goals.
-            </p>
-          </article>
-
-          <article class="process-card">
-            <span class="process-number">STEP 02</span>
-            <h3>Design &amp; Structure</h3>
-            <p>
-              Plan the page layouts, visual style,
-              navigation and content hierarchy.
-            </p>
-          </article>
-
-          <article class="process-card">
-            <span class="process-number">STEP 03</span>
-            <h3>Development &amp; Testing</h3>
-            <p>
-              Build the website and review links,
-              responsive layouts and essential functionality.
-            </p>
-          </article>
-
-          <article class="process-card">
-            <span class="process-number">STEP 04</span>
-            <h3>Launch &amp; Improvements</h3>
-            <p>
-              Publish the website after checks and
-              identify future improvements as needed.
-            </p>
-          </article>
-
+          <article class="process-step"><span class="step-tag">Step 01</span><h3>Goal &amp; Sitemap Planning</h3><p>Define your core pages, target customers, service hierarchy, and primary conversion actions.</p></article>
+          <article class="process-step"><span class="step-tag">Step 02</span><h3>Wireframe &amp; Copy Direction</h3><p>Structure each section around buyer questions, benefits, and clear visual hierarchy.</p></article>
+          <article class="process-step"><span class="step-tag">Step 03</span><h3>Responsive Development</h3><p>Build clean, accessible HTML/CSS/JS or CMS templates tested across desktop, tablet, and mobile viewports.</p></article>
+          <article class="process-step"><span class="step-tag">Step 04</span><h3>SEO, Speed &amp; QA Launch</h3><p>Validate forms, links, schema, metadata, and tracking events before publishing live.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section" id="faq">
+    <section class="section">
       <div class="container">
-
-        <div class="section-heading">
-          <span class="section-label">Frequently Asked Questions</span>
-          <h2>Web Design &amp; Development FAQs</h2>
-          <p>
-            Learn more about website planning, development
-            and the features your business may need.
-          </p>
+        <div class="section-head">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Industries &amp; Practical Examples</div>
+          <h2>Websites adapted to how your customers book</h2>
         </div>
-
-        <div class="faq-list">
-
-          <article class="faq-item">
-            <h3>Why does my business need a website?</h3>
-            <p>
-              A website gives customers a place to learn about
-              your business, explore services and find contact details.
-              It can also support your digital marketing activities.
-            </p>
-          </article>
-
-          <article class="faq-item">
-            <h3>Will my website work on mobile devices?</h3>
-            <p>
-              Responsive design helps a website adapt to mobile,
-              tablet and desktop screens. The final result should
-              be tested on different screen sizes.
-            </p>
-          </article>
-
-          <article class="faq-item">
-            <h3>Can you redesign my existing website?</h3>
-            <p>
-              Yes. A redesign can improve the visual layout,
-              content organization, navigation and mobile usability
-              of an existing website.
-            </p>
-          </article>
-
-          <article class="faq-item">
-            <h3>Will my website be SEO-friendly?</h3>
-            <p>
-              A website can be built with SEO fundamentals such
-              as clear headings, descriptive titles, crawlable
-              links and a logical page structure. Rankings are not guaranteed.
-            </p>
-          </article>
-
-          <article class="faq-item">
-            <h3>How long does website development take?</h3>
-            <p>
-              The timeline depends on the number of pages,
-              required features, content readiness and project scope.
-              A clear plan helps estimate the time needed.
-            </p>
-          </article>
-
-          <article class="faq-item">
-            <h3>Can I update website content later?</h3>
-            <p>
-              Yes. Content can be updated through the editing
-              method supported by your website platform. For a
-              coded website, changes may require editing HTML or CSS.
-            </p>
-          </article>
-
+        <div class="grid-3">
+          <article class="card"><h3>Gyms, Salons &amp; Clinics</h3><p>Clear service/package breakdowns, location accessibility, before-visit FAQs, and instant WhatsApp booking buttons.</p></article>
+          <article class="card"><h3>Real Estate &amp; Construction</h3><p>Project showcase layouts with floor/location highlights, downloadable or structured specs, and qualified buyer enquiry forms.</p></article>
+          <article class="card"><h3>Startups &amp; B2B Services</h3><p>Credible positioning, capability pages, educational resource hubs, and strategy call scheduling.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact-section" id="contact">
+    <section class="section section-alt" id="faq">
       <div class="container">
-
-        <span class="section-label">Let's Build Something Great</span>
-        <h2>Ready to Build Your Business Website?</h2>
-
-        <p>
-          Share your website requirements and business goals.
-          Let's discuss a design and development approach that
-          suits your needs.
-        </p>
-
-        <div class="button-row contact-buttons">
-          <a class="btn btn-primary"
-             href="https://wa.me/message/YISI4KQVCBLKN1"
-             target="_blank"
-             rel="noopener noreferrer">
-            Contact Us on WhatsApp
-          </a>
-
-          <a class="btn btn-secondary" href="index.html#contact">
-            Visit Main Contact Page
-          </a>
+        <div class="section-head section-head--center">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Web Design FAQs</div>
+          <h2>Questions business owners ask before building a site</h2>
         </div>
-
+        <div class="faq-wrap">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" aria-expanded="true">How long does it take to design and launch a business website? <span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>A focused landing page or compact 5-page business website typically takes 1 to 2 weeks once content and brand details are finalized. Larger multi-service websites or e-commerce builds take 3 to 5 weeks.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">Will my website be mobile-friendly and SEO-ready? <span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>Yes. Every site we build is tested on mobile, tablet, and desktop screen sizes and includes semantic headings, meta titles/descriptions, canonical tags, XML sitemap support, and structured data.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">Can you redesign my existing outdated website without losing SEO URLs? <span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>Yes. We audit existing indexed URLs first and preserve key URL paths (or configure clean redirects where hosting supports them) so existing search visibility is protected.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">Do I own my domain and website files? <span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>Yes. Your domain, hosting account, and website assets remain under your ownership.</p></div>
+          </div>
+        </div>
       </div>
     </section>
 
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Related Services</div>
+          <h2>Drive qualified traffic to your new website</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card"><h3>SEO Services</h3><p>Turn your fast new site architecture into long-term organic search visibility.</p><a class="card-link" href="seo-services.html">Explore SEO Services &rarr;</a></article>
+          <article class="card"><h3>Google Ads Management</h3><p>Send immediate high-intent search clicks to your new conversion landing pages.</p><a class="card-link" href="google-ads.html">Explore Google Ads &rarr;</a></article>
+          <article class="card"><h3>AI Marketing Automation</h3><p>Automatically follow up with every visitor who submits your website form.</p><a class="card-link" href="ai-marketing-automation.html">Explore AI Automation &rarr;</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Ready for a website your business is proud to share?</h2>
+          <p>Book a free 15-minute strategy call to review your current site or plan a clean, high-converting build from scratch.</p>
+          <div class="cta-row">
+            <a class="btn btn-white" href="contact.html">Book a Free 15-Minute Strategy Call</a>
+            <a class="btn btn-wa" href="https://wa.me/message/YISI4KQVCBLKN1" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="container">
-      <p>
-        © 2026 G7 Digital Marketing. All rights reserved.
-        <a href="index.html">Visit Homepage</a>
-      </p>
+      <div class="footer-grid">
+        <div><div class="footer-brand">G7 Digital Marketing</div><div class="footer-tagline">Build. Market. Grow.</div><p class="footer-desc">Digital marketing and web solutions for businesses across Punjab, India.</p></div>
+        <div><h4>Services</h4><ul class="footer-links"><li><a href="seo-services.html">SEO Services</a></li><li><a href="web-design-development.html">Web Design &amp; Development</a></li><li><a href="social-media-marketing.html">Social Media Marketing</a></li><li><a href="meta-ads.html">Meta Ads Management</a></li><li><a href="google-ads.html">Google Ads Management</a></li><li><a href="content-marketing.html">Content Marketing</a></li><li><a href="ai-marketing-automation.html">AI Marketing Automation</a></li><li><a href="email-marketing.html">Email Marketing</a></li></ul></div>
+        <div><h4>Company &amp; Resources</h4><ul class="footer-links"><li><a href="about.html">About G7</a></li><li><a href="portfolio.html">Portfolio &amp; Blueprints</a></li><li><a href="blog/index.html">Marketing Blog</a></li><li><a href="contact.html">Book Strategy Call</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li></ul></div>
+        <div><h4>Contact</h4><ul class="footer-links"><li><a href="https://wa.me/message/YISI4KQVCBLKN1" target="_blank" rel="noopener noreferrer">WhatsApp Us</a></li><li><a href="tel:+917888325580">+91 78883 25580</a></li><li><span>Service Region: Punjab, India</span></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; <span class="js-year">2026</span> G7 Digital Marketing. All rights reserved.</span><div class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><a href="sitemap.xml">Sitemap</a></div></div>
     </div>
   </footer>
 
+  <a class="wa-float" href="https://wa.me/message/YISI4KQVCBLKN1" target="_blank" rel="noopener noreferrer" aria-label="Chat with G7 Digital Marketing on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span class="wa-float-text">WhatsApp</span>
+  </a>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

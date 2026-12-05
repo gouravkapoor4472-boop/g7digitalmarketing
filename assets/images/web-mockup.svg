@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Responsive desktop and mobile website design preview mockup">
+  <rect width="800" height="500" rx="18" fill="#F6F8FB"/>
+  <rect x="1" y="1" width="798" height="498" rx="17" fill="none" stroke="#CBD5E1"/>
+  <!-- Desktop Browser Frame -->
+  <rect x="36" y="36" width="540" height="388" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="36" y="36" width="540" height="34" rx="14" fill="#071120"/>
+  <circle cx="58" cy="53" r="4.5" fill="#94A3B8"/>
+  <circle cx="74" cy="53" r="4.5" fill="#94A3B8"/>
+  <circle cx="90" cy="53" r="4.5" fill="#94A3B8"/>
+  <rect x="120" y="45" width="260" height="16" rx="8" fill="#0E2A4D"/>
+  <!-- Desktop Hero Mock -->
+  <rect x="36" y="70" width="540" height="184" fill="#0A182E"/>
+  <rect x="64" y="96" width="120" height="10" rx="5" fill="#60A5FA"/>
+  <rect x="64" y="118" width="260" height="18" rx="5" fill="#FFFFFF"/>
+  <rect x="64" y="144" width="220" height="18" rx="5" fill="#FFFFFF"/>
+  <rect x="64" y="176" width="240" height="9" rx="4.5" fill="#CBD5E1" fill-opacity="0.6"/>
+  <rect x="64" y="202" width="124" height="32" rx="7" fill="#1D6BFF"/>
+  <rect x="198" y="202" width="110" height="32" rx="7" fill="none" stroke="#93C5FD"/>
+  <rect x="366" y="96" width="182" height="136" rx="10" fill="#0E2A4D" stroke="#60A5FA" stroke-opacity="0.35"/>
+  <!-- Desktop 3 Cards Mock -->
+  <rect x="64" y="276" width="148" height="122" rx="10" fill="#F6F8FB" stroke="#E2E8F0"/>
+  <rect x="80" y="294" width="32" height="32" rx="7" fill="#0E2A4D"/>
+  <rect x="80" y="338" width="108" height="10" rx="5" fill="#0B0F17"/>
+  <rect x="80" y="358" width="114" height="7" rx="3.5" fill="#64748B"/>
+  <rect x="232" y="276" width="148" height="122" rx="10" fill="#F6F8FB" stroke="#E2E8F0"/>
+  <rect x="248" y="294" width="32" height="32" rx="7" fill="#1D6BFF"/>
+  <rect x="248" y="338" width="108" height="10" rx="5" fill="#0B0F17"/>
+  <rect x="248" y="358" width="114" height="7" rx="3.5" fill="#64748B"/>
+  <rect x="400" y="276" width="148" height="122" rx="10" fill="#F6F8FB" stroke="#E2E8F0"/>
+  <rect x="416" y="294" width="32" height="32" rx="7" fill="#0E2A4D"/>
+  <rect x="416" y="338" width="108" height="10" rx="5" fill="#0B0F17"/>
+  <rect x="416" y="358" width="114" height="7" rx="3.5" fill="#64748B"/>
+  <!-- Mobile Phone Frame Overlapping Cleanly -->
+  <rect x="540" y="106" width="218" height="358" rx="26" fill="#071120" stroke="#0B0F17" stroke-width="4"/>
+  <rect x="614" y="120" width="70" height="7" rx="3.5" fill="#334155"/>
+  <rect x="556" y="140" width="186" height="306" rx="16" fill="#FFFFFF"/>
+  <rect x="556" y="140" width="186" height="142" rx="16" fill="#0A182E"/>
+  <rect x="574" y="162" width="134" height="12" rx="4" fill="#FFFFFF"/>
+  <rect x="574" y="182" width="114" height="12" rx="4" fill="#60A5FA"/>
+  <rect x="574" y="206" width="148" height="7" rx="3.5" fill="#CBD5E1" fill-opacity="0.7"/>
+  <rect x="574" y="232" width="150" height="32" rx="7" fill="#1D6BFF"/>
+  <rect x="574" y="300" width="150" height="58" rx="8" fill="#F6F8FB" stroke="#E2E8F0"/>
+  <rect x="574" y="370" width="150" height="58" rx="8" fill="#F6F8FB" stroke="#E2E8F0"/>
+</svg>

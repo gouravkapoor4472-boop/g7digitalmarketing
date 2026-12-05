@@ -1,24 +1,25 @@
 # G7 Digital Marketing
 > Tagline: Build. Market. Grow.
 > Website: https://gouravkapoor4472-boop.github.io/g7digitalmarketing/
-> Region Served: Punjab, India (including Ludhiana, Chandigarh/Mohali, Jalandhar, Amritsar, Patiala, Bathinda) & remote pan-India
-> Contact: WhatsApp https://wa.me/message/YISI4KQVCBLKN1 | Phone +91-78883-25580
+> Service Reach: Clients across India (with regional roots in Ludhiana and Punjab)
+> Contact: WhatsApp https://wa.me/message/YISI4KQVCBLKN1 | Enquiry Form https://gouravkapoor4472-boop.github.io/g7digitalmarketing/contact.html
 
 ## About
-G7 Digital Marketing is a digital marketing and web solutions agency serving small businesses, startups, e-commerce brands, gyms, restaurants, salons, real estate businesses, and service-based companies.
+G7 Digital Marketing is a digital media marketing company and web marketing service partner helping small businesses, startups, e-commerce brands, gyms, restaurants, salons, real estate agents, and service-based companies across India grow through measurable search, web, paid ads, and email marketing systems.
 
 ## Core Services
-- [SEO Services](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/seo-services.html): Technical SEO, on-page SEO, local SEO, Google Business Profile alignment, AEO, and GEO.
-- [Web Design & Development](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/web-design-development.html): Mobile-first business websites, landing pages, e-commerce builds, and speed upgrades.
+- [SEO Services](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/seo-services.html): Technical SEO, on-page SEO, local "near me" SEO, Google Business Profile alignment, AEO, and GEO.
+- [Web Design & Development](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/web-design-development.html): Mobile-first business websites, landing pages, e-commerce builds, and Core Web Vitals optimization.
 - [Social Media Marketing](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/social-media-marketing.html): Content calendars, Instagram/Facebook/LinkedIn strategy, and short-form video direction.
 - [Meta Ads Management](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/meta-ads.html): Facebook and Instagram lead campaigns, Pixel tracking, and retargeting.
 - [Google Ads Management](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/google-ads.html): Search and Display PPC campaigns with negative keyword hygiene and conversion tracking.
 - [Content Marketing](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/content-marketing.html): Website copywriting, educational articles, and AEO/GEO-structured content.
-- [AI Marketing Automation](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/ai-marketing-automation.html): Automated lead routing, WhatsApp qualification workflows, and CRM integration.
-- [Email Marketing](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/email-marketing.html): Welcome sequences, retention flows, and SPF/DKIM/DMARC deliverability setup.
+- [AI Marketing Automation](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/ai-marketing-automation.html): Trigger-based lead routing, opt-in WhatsApp qualification workflows, and CRM integration.
+- [Email Marketing](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/email-marketing.html): Promotional email marketing, best email sending service setup (SPF/DKIM/DMARC), lifecycle flows, and real estate email nurture.
+- [Real Estate Marketing](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/real-estate-marketing.html): Online lead generation, landing pages, Google/Meta Ads, and email marketing for real estate agents and builders.
 
 ## Agency & Resources
 - [About G7](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/about.html)
-- [Portfolio & Blueprints](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/portfolio.html)
+- [Demo Projects & Portfolio](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/portfolio.html)
 - [Book a Free 15-Minute Strategy Call](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/contact.html)
 - [Marketing Blog](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/blog/index.html)

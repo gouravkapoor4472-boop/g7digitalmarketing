@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Marketing automation workflow connecting enquiry forms, WhatsApp routing, and CRM follow-up">
+  <rect width="800" height="500" rx="18" fill="#071120"/>
+  <rect x="24" y="24" width="752" height="452" rx="14" fill="#0E2A4D" stroke="#60A5FA" stroke-opacity="0.3"/>
+  <!-- Step 1: Web/Ad Lead -->
+  <rect x="56" y="170" width="186" height="160" rx="14" fill="#071120" stroke="#60A5FA" stroke-opacity="0.5"/>
+  <rect x="80" y="198" width="44" height="44" rx="10" fill="#1D6BFF"/>
+  <rect x="80" y="258" width="128" height="12" rx="6" fill="#FFFFFF"/>
+  <rect x="80" y="280" width="138" height="8" rx="4" fill="#93C5FD" fill-opacity="0.7"/>
+  <rect x="80" y="298" width="110" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.5"/>
+  <!-- Arrow 1 -->
+  <path d="M242 250H306" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <path d="M298 242L308 250L298 258" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Step 2: Instant WhatsApp + Sheet Routing -->
+  <rect x="308" y="130" width="186" height="240" rx="14" fill="#071120" stroke="#1D6BFF"/>
+  <rect x="332" y="156" width="138" height="24" rx="12" fill="#1D6BFF" fill-opacity="0.25"/>
+  <rect x="332" y="198" width="138" height="64" rx="10" fill="#0E2A4D"/>
+  <rect x="348" y="214" width="90" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="348" y="232" width="104" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="332" y="278" width="138" height="64" rx="10" fill="#16793D"/>
+  <rect x="348" y="296" width="106" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="348" y="314" width="84" height="8" rx="4" fill="#DCFCE7"/>
+  <!-- Arrow 2 -->
+  <path d="M494 250H558" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <path d="M550 242L560 250L550 258" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Step 3: Qualified CRM & Appointment -->
+  <rect x="560" y="170" width="186" height="160" rx="14" fill="#071120" stroke="#60A5FA" stroke-opacity="0.5"/>
+  <circle cx="604" cy="216" r="20" fill="#1D6BFF"/>
+  <path d="M595 216L601 222L613 209" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="584" y="256" width="132" height="12" rx="6" fill="#FFFFFF"/>
+  <rect x="584" y="278" width="136" height="8" rx="4" fill="#93C5FD" fill-opacity="0.7"/>
+  <rect x="584" y="296" width="112" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.5"/>
+</svg>

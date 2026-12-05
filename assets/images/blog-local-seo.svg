@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Local SEO map pin and Punjab business listing preview">
+  <rect width="640" height="360" fill="#071120"/>
+  <path d="M40 90L220 40L410 110L600 50M20 230L190 180L380 260L610 190M150 20L120 340M350 20L320 340M500 20L480 340" stroke="#1D6BFF" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="240" cy="166" r="88" fill="#1D6BFF" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.35" stroke-dasharray="6 6"/>
+  <path d="M240 106C215.7 106 196 125.7 196 150C196 182.8 240 228 240 228C240 228 284 182.8 284 150C284 125.7 264.3 106 240 106Z" fill="#1D6BFF" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="240" cy="150" r="14" fill="#FFFFFF"/>
+  <rect x="350" y="88" width="224" height="184" rx="14" fill="#0E2A4D" stroke="#93C5FD" stroke-opacity="0.35"/>
+  <rect x="374" y="114" width="120" height="12" rx="6" fill="#FFFFFF"/>
+  <rect x="374" y="140" width="166" height="8" rx="4" fill="#93C5FD" fill-opacity="0.6"/>
+  <rect x="374" y="160" width="144" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.4"/>
+  <rect x="374" y="192" width="176" height="1" fill="#ffffff" fill-opacity="0.14"/>
+  <rect x="374" y="212" width="80" height="30" rx="8" fill="#1D6BFF"/>
+  <rect x="466" y="212" width="84" height="30" rx="8" fill="#071120" stroke="#60A5FA" stroke-opacity="0.5"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Technical SEO and search visibility architecture diagram">
+  <rect width="640" height="360" fill="#0A182E"/>
+  <path d="M0 72H640M0 144H640M0 216H640M0 288H640M128 0V360M256 0V360M384 0V360M512 0V360" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <rect x="64" y="54" width="512" height="252" rx="14" fill="#0E2A4D" stroke="#3B82F6" stroke-opacity="0.35"/>
+  <rect x="92" y="84" width="260" height="34" rx="8" fill="#071120" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <circle cx="114" cy="101" r="7" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <path d="M119 106L124 111" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+  <rect x="136" y="96" width="150" height="10" rx="5" fill="#93C5FD" fill-opacity="0.5"/>
+  <rect x="92" y="144" width="210" height="132" rx="10" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="112" y="166" width="110" height="10" rx="5" fill="#60A5FA"/>
+  <rect x="112" y="190" width="168" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.45"/>
+  <rect x="112" y="208" width="142" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.3"/>
+  <rect x="112" y="234" width="90" height="22" rx="6" fill="#1D6BFF"/>
+  <rect x="326" y="144" width="222" height="132" rx="10" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <path d="M352 246L392 216L430 226L472 182L518 164" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="392" cy="216" r="5" fill="#FFFFFF"/>
+  <circle cx="430" cy="226" r="5" fill="#FFFFFF"/>
+  <circle cx="472" cy="182" r="5" fill="#FFFFFF"/>
+  <circle cx="518" cy="164" r="6" fill="#1D6BFF" stroke="#FFFFFF" stroke-width="2"/>
+</svg>

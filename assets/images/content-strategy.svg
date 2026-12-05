@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Content marketing hub-and-spoke topic cluster and AEO structure">
+  <rect width="800" height="500" rx="18" fill="#F6F8FB"/>
+  <rect x="1" y="1" width="798" height="498" rx="17" fill="none" stroke="#CBD5E1"/>
+  <!-- Connecting Lines -->
+  <path d="M400 250L190 130M400 250L610 130M400 250L190 370M400 250L610 370" stroke="#1D6BFF" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="6 6"/>
+  <!-- Center Pillar Hub -->
+  <rect x="290" y="190" width="220" height="120" rx="16" fill="#071120"/>
+  <rect x="320" y="216" width="100" height="10" rx="5" fill="#60A5FA"/>
+  <rect x="320" y="240" width="160" height="14" rx="5" fill="#FFFFFF"/>
+  <rect x="320" y="266" width="132" height="9" rx="4.5" fill="#CBD5E1" fill-opacity="0.7"/>
+  <!-- 4 Spoke Articles -->
+  <rect x="74" y="74" width="210" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="96" y="96" width="76" height="8" rx="4" fill="#1D6BFF"/>
+  <rect x="96" y="116" width="160" height="12" rx="5" fill="#0B0F17"/>
+  <rect x="96" y="138" width="140" height="8" rx="4" fill="#64748B"/>
+  <rect x="516" y="74" width="210" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="538" y="96" width="76" height="8" rx="4" fill="#1D6BFF"/>
+  <rect x="538" y="116" width="160" height="12" rx="5" fill="#0B0F17"/>
+  <rect x="538" y="138" width="140" height="8" rx="4" fill="#64748B"/>
+  <rect x="74" y="322" width="210" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="96" y="344" width="76" height="8" rx="4" fill="#1D6BFF"/>
+  <rect x="96" y="364" width="160" height="12" rx="5" fill="#0B0F17"/>
+  <rect x="96" y="386" width="140" height="8" rx="4" fill="#64748B"/>
+  <rect x="516" y="322" width="210" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="538" y="344" width="76" height="8" rx="4" fill="#1D6BFF"/>
+  <rect x="538" y="364" width="160" height="12" rx="5" fill="#0B0F17"/>
+  <rect x="538" y="386" width="140" height="8" rx="4" fill="#64748B"/>
+</svg>

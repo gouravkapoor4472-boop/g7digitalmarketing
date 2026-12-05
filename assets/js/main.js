@@ -167,7 +167,7 @@
     });
   });
 
-  /* 5. Contact Form Validation, Verified Fetch Submission & Duplicate Guard */
+  /* 5. Contact Form Validation, Hidden-Iframe + postMessage Verification & Duplicate Guard */
   var contactForm = document.getElementById('contactForm');
   if (contactForm) {
     var feedback = document.getElementById('formFeedback');
@@ -210,6 +210,12 @@
       }
     }
 
+    function isTrustedAppsScriptOrigin(origin) {
+      if (!origin) return false;
+      return /^https:\/\/([a-z0-9-]+\.)?googleusercontent\.com$/i.test(origin) ||
+             /^https:\/\/script\.google\.com$/i.test(origin);
+    }
+
     contactForm.addEventListener('submit', function (e) {
       e.preventDefault();
       if (isSubmitting) return;
@@ -237,7 +243,6 @@
       var hpValue = trapEl ? trapEl.value.trim() : '';
       var waDirectHref = 'https://wa.me/message/YISI4KQVCBLKN1';
 
-      /* Client-side honeypot & field validation */
       if (hpValue) {
         showFeedback('error', 'Unable to process enquiry. Please use WhatsApp if you need assistance.');
         return;
@@ -281,7 +286,7 @@
       if (checkRecentDuplicate(fingerprint)) {
         showFeedback(
           'error',
-          'Your enquiry was already received moments ago. Please wait before submitting the same request again, or ' +
+          'Your enquiry was already submitted moments ago. Please wait before submitting the same request again, or ' +
           '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">message us on WhatsApp &rarr;</a>'
         );
         return;
@@ -302,109 +307,151 @@
         submitBtn.disabled = true;
         submitBtn.textContent = 'Sending & verifying...';
       }
-      showFeedback('pending', 'Sending your enquiry and verifying delivery...');
+      showFeedback('pending', 'Submitting your enquiry and waiting for backend confirmation...');
 
-      var params = new URLSearchParams();
-      params.append('submittedAt', new Date().toISOString());
-      params.append('name', name);
-      params.append('business', business);
-      params.append('email', email);
-      params.append('phone', phone);
-      params.append('service', selectedService);
-      params.append('budget', selectedBudget);
-      params.append('website', website);
-      params.append('message', message);
-      params.append('hp_field', hpValue);
-      params.append('elapsedMs', String(Date.now() - formLoadedAt));
-      params.append('submissionId', createSubmissionId());
-      params.append('pageUrl', window.location.href);
+      var frame = document.querySelector('iframe[name="hiddenSheetFrame"]');
+      if (!frame) {
+        frame = document.createElement('iframe');
+        frame.name = 'hiddenSheetFrame';
+        frame.title = 'Form submission background frame';
+        frame.setAttribute('aria-hidden', 'true');
+        frame.style.display = 'none';
+        document.body.appendChild(frame);
+      }
 
-      var controller = typeof AbortController === 'function' ? new AbortController() : null;
-      var timeoutId = setTimeout(function () {
-        if (controller) controller.abort();
-      }, 12000);
+      var settled = false;
+      var hardTimeoutId = null;
+      var loadGraceId = null;
 
-      /* Simple application/x-www-form-urlencoded POST avoids CORS preflight and reads verified JSON from Apps Script */
-      fetch(sheetUrl, {
-        method: 'POST',
-        mode: 'cors',
-        redirect: 'follow',
-        body: params,
-        signal: controller ? controller.signal : undefined
-      })
-        .then(function (response) {
-          return response.text().then(function (rawText) {
-            var data = null;
-            try {
-              data = JSON.parse(rawText);
-            } catch (parseErr) {
-              data = null;
-            }
-            if (!response.ok || !data) {
-              throw new Error('Backend did not return a verified JSON confirmation.');
-            }
-            return data;
-          });
-        })
-        .then(function (data) {
-          if (data.duplicate === true) {
-            pushEvent('form_submit_error', { reason: 'duplicate', page_path: window.location.pathname });
-            showFeedback(
-              'error',
-              escapeHtml(data.error || 'This enquiry was already submitted recently.') + ' ' +
-              '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">Message us on WhatsApp &rarr;</a>'
-            );
+      function cleanupListeners() {
+        clearTimeout(hardTimeoutId);
+        clearTimeout(loadGraceId);
+        window.removeEventListener('message', handlePostMessage);
+        frame.onload = null;
+        frame.onerror = null;
+        isSubmitting = false;
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = defaultBtnText;
+        }
+      }
+
+      function settleError(reasonCode, userHtml) {
+        if (settled) return;
+        settled = true;
+        cleanupListeners();
+        pushEvent('form_submit_error', { reason: reasonCode, page_path: window.location.pathname });
+        showFeedback('error', userHtml);
+      }
+
+      function handlePostMessage(event) {
+        if (settled || !isTrustedAppsScriptOrigin(event.origin)) return;
+
+        var data = event.data;
+        if (typeof data === 'string') {
+          try {
+            data = JSON.parse(data);
+          } catch (err) {
             return;
           }
+        }
 
-          var saveConfirmed = data.saved === true || (data.ok === true && typeof data.saved === 'undefined');
-          var mailConfirmed = data.emailSent === true;
+        if (!data || data.type !== 'g7-form-result') return;
 
-          if (data.ok !== true || !saveConfirmed || !mailConfirmed) {
-            var serverMsg = data.error || 'The enquiry could not be fully saved and confirmed by email.';
-            pushEvent('form_submit_error', { reason: 'backend_rejected', page_path: window.location.pathname });
-            showFeedback(
-              'error',
-              'Submission not confirmed: ' + escapeHtml(serverMsg) + ' Please try again or ' +
-              '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">message G7 directly on WhatsApp &rarr;</a>'
-            );
-            return;
-          }
+        settled = true;
+        cleanupListeners();
 
+        if (data.ok === true && data.emailSent !== false) {
           recordRecentSubmission(fingerprint);
           pushEvent('form_submit', {
             form_id: 'contactForm',
             service_selected: selectedService,
-            delivery_method: 'google_apps_script_verified',
+            delivery_method: 'google_apps_script_postmessage',
             page_path: window.location.pathname
           });
-
           showFeedback(
             'success',
-            'Thank you, ' + escapeHtml(name) + '. Your enquiry has been saved and confirmed. We will respond shortly — or ' +
-            '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">message us on WhatsApp &rarr;</a>'
+            'Thank you, ' + escapeHtml(name) + '. ' + escapeHtml(data.message || 'Your enquiry has been saved and confirmed.') + ' ' +
+            '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">Message us on WhatsApp &rarr;</a>'
           );
           contactForm.reset();
           formLoadedAt = Date.now();
-        })
-        .catch(function (err) {
-          var reason = err && err.name === 'AbortError' ? 'timeout' : 'network_or_invalid_response';
-          pushEvent('form_submit_error', { reason: reason, page_path: window.location.pathname });
-          showFeedback(
-            'error',
-            'We could not verify delivery of your enquiry (' + (reason === 'timeout' ? 'request timed out' : 'server verification unavailable') + '). ' +
-            'Your enquiry was NOT confirmed. Please retry or ' +
-            '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">chat directly on WhatsApp &rarr;</a>'
+          return;
+        }
+
+        var backendErr = data.message || data.error || 'Submission failed on the backend.';
+        pushEvent('form_submit_error', { reason: 'backend_rejected', page_path: window.location.pathname });
+        showFeedback(
+          'error',
+          escapeHtml(backendErr) + ' Please check your details or ' +
+          '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">message G7 directly on WhatsApp &rarr;</a>'
+        );
+      }
+
+      window.addEventListener('message', handlePostMessage);
+
+      /* Never treat iframe load as success: only start a short grace wait for g7-form-result postMessage */
+      frame.onload = function () {
+        if (settled) return;
+        clearTimeout(loadGraceId);
+        loadGraceId = setTimeout(function () {
+          settleError(
+            'postmessage_not_received',
+            'Your enquiry could not be verified from the backend response. If you do not receive confirmation, please ' +
+            '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">message G7 directly on WhatsApp &rarr;</a>'
           );
-        })
-        .finally(function () {
-          clearTimeout(timeoutId);
-          isSubmitting = false;
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.textContent = defaultBtnText;
-          }
-        });
+        }, 2500);
+      };
+
+      frame.onerror = function () {
+        settleError(
+          'iframe_error',
+          'Submission failed due to a connection error. Please ' +
+          '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">reach us directly on WhatsApp &rarr;</a>'
+        );
+      };
+
+      hardTimeoutId = setTimeout(function () {
+        settleError(
+          'timeout',
+          'Backend confirmation timed out. Please retry or ' +
+          '<a href="' + waDirectHref + '" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">chat directly on WhatsApp &rarr;</a>'
+        );
+      }, 15000);
+
+      var sheetForm = document.createElement('form');
+      sheetForm.action = sheetUrl;
+      sheetForm.method = 'POST';
+      sheetForm.target = 'hiddenSheetFrame';
+      sheetForm.style.display = 'none';
+
+      var fields = {
+        submittedAt: new Date().toISOString(),
+        name: name,
+        business: business,
+        email: email,
+        phone: phone,
+        service: selectedService,
+        budget: selectedBudget,
+        website: website,
+        message: message,
+        hp_field: hpValue,
+        elapsedMs: String(Date.now() - formLoadedAt),
+        submissionId: createSubmissionId(),
+        pageUrl: window.location.href
+      };
+
+      Object.keys(fields).forEach(function (key) {
+        var input = document.createElement('input');
+        input.type = 'hidden';
+        input.name = key;
+        input.value = fields[key];
+        sheetForm.appendChild(input);
+      });
+
+      document.body.appendChild(sheetForm);
+      sheetForm.submit();
+      document.body.removeChild(sheetForm);
     });
   }
 

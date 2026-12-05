@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="SEO versus Google Ads timeline and ROI trajectory comparison illustration">
+  <rect width="640" height="360" rx="14" fill="#071120"/>
+  <rect x="24" y="24" width="592" height="312" rx="12" fill="#0D1E36" stroke="#1E3A5F"/>
+  <text x="46" y="54" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="12" font-weight="700">SEO VS GOOGLE ADS TRAJECTORY</text>
+  <rect x="408" y="36" width="84" height="22" rx="11" fill="#1D6BFF" fill-opacity="0.25"/>
+  <text x="450" y="51" text-anchor="middle" fill="#93C5FD" font-family="Arial, sans-serif" font-size="10" font-weight="700">SEO</text>
+  <rect x="502" y="36" width="92" height="22" rx="11" fill="#0D9488" fill-opacity="0.25"/>
+  <text x="548" y="51" text-anchor="middle" fill="#5EEAD4" font-family="Arial, sans-serif" font-size="10" font-weight="700">GOOGLE ADS</text>
+  <!-- Gridlines -->
+  <line x1="60" y1="268" x2="584" y2="268" stroke="#334155" stroke-width="1.5"/>
+  <line x1="60" y1="214" x2="584" y2="214" stroke="#1E3A5F" stroke-dasharray="4 4"/>
+  <line x1="60" y1="160" x2="584" y2="160" stroke="#1E3A5F" stroke-dasharray="4 4"/>
+  <line x1="60" y1="106" x2="584" y2="106" stroke="#1E3A5F" stroke-dasharray="4 4"/>
+  <!-- Immediate Google Ads Line -->
+  <path d="M 70 250 L 128 164 L 260 156 L 410 152 L 570 148" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Compounding SEO Curve -->
+  <path d="M 70 264 C 180 262, 260 226, 360 164 C 440 116, 510 92, 570 84" fill="none" stroke="#60A5FA" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="570" cy="84" r="5" fill="#FFFFFF" stroke="#1D6BFF" stroke-width="2"/>
+  <circle cx="570" cy="148" r="5" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+  <rect x="60" y="284" width="248" height="36" rx="8" fill="#081528" stroke="#1E3A5F"/>
+  <text x="74" y="306" fill="#93C5FD" font-family="Arial, sans-serif" font-size="11" font-weight="700">Google Ads: Immediate Lead Flow</text>
+  <rect x="332" y="284" width="252" height="36" rx="8" fill="#081528" stroke="#1E3A5F"/>
+  <text x="346" y="306" fill="#5EEAD4" font-family="Arial, sans-serif" font-size="11" font-weight="700">SEO: Compounding Organic Asset</text>
+</svg>

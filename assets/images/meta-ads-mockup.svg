@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Instagram and Facebook Meta Ads creative mockup and lead form funnel preview">
+  <rect width="800" height="500" rx="18" fill="#071120"/>
+  <rect x="24" y="24" width="752" height="452" rx="14" fill="#0E2A4D" stroke="#60A5FA" stroke-opacity="0.3"/>
+  <!-- Left Mobile Social Ad Creative Card -->
+  <rect x="64" y="44" width="280" height="412" rx="22" fill="#FFFFFF"/>
+  <rect x="64" y="44" width="280" height="50" rx="22" fill="#F8FAFC"/>
+  <circle cx="94" cy="69" r="13" fill="#0E2A4D"/>
+  <rect x="116" y="61" width="96" height="8" rx="4" fill="#0B0F17"/>
+  <rect x="116" y="74" width="58" height="6" rx="3" fill="#64748B"/>
+  <!-- Ad Visual Area -->
+  <rect x="80" y="106" width="248" height="196" rx="12" fill="#0A182E"/>
+  <rect x="102" y="130" width="92" height="18" rx="9" fill="#1D6BFF"/>
+  <rect x="102" y="162" width="194" height="16" rx="5" fill="#FFFFFF"/>
+  <rect x="102" y="186" width="154" height="16" rx="5" fill="#60A5FA"/>
+  <rect x="102" y="218" width="180" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.65"/>
+  <rect x="102" y="250" width="118" height="30" rx="7" fill="#1D6BFF"/>
+  <!-- Ad CTA Bar -->
+  <rect x="80" y="314" width="248" height="44" rx="8" fill="#EFF5FF" stroke="#DBEAFE"/>
+  <rect x="96" y="331" width="110" height="9" rx="4.5" fill="#0E2A4D"/>
+  <rect x="234" y="324" width="80" height="24" rx="6" fill="#16793D"/>
+  <rect x="80" y="374" width="204" height="9" rx="4.5" fill="#334155"/>
+  <rect x="80" y="392" width="166" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="80" y="416" width="130" height="18" rx="9" fill="#F1F5F9"/>
+
+  <!-- Right Audience & Funnel Breakdown -->
+  <rect x="376" y="44" width="366" height="194" rx="12" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="400" y="76" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">AUDIENCE &amp; RADIUS TARGETING</text>
+  <rect x="400" y="96" width="318" height="34" rx="8" fill="#0E2A4D"/>
+  <rect x="416" y="109" width="180" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="650" y="109" width="52" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="400" y="142" width="318" height="34" rx="8" fill="#0E2A4D"/>
+  <rect x="416" y="155" width="154" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="640" y="155" width="62" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="400" y="188" width="318" height="34" rx="8" fill="#0E2A4D"/>
+  <rect x="416" y="201" width="198" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="660" y="201" width="42" height="8" rx="4" fill="#16793D"/>
+
+  <rect x="376" y="256" width="366" height="200" rx="12" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="400" y="288" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">QUALIFIED LEAD FORM + WHATSAPP</text>
+  <rect x="400" y="308" width="318" height="36" rx="8" fill="#0E2A4D"/>
+  <rect x="416" y="322" width="160" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="400" y="356" width="318" height="36" rx="8" fill="#0E2A4D"/>
+  <rect x="416" y="370" width="190" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="400" y="406" width="160" height="32" rx="8" fill="#1D6BFF"/>
+  <rect x="572" y="406" width="146" height="32" rx="8" fill="#16793D"/>
+</svg>

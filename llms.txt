@@ -8,7 +8,7 @@
 G7 Digital Marketing is a digital media marketing company and web marketing service partner helping small businesses, startups, e-commerce brands, gyms, restaurants, salons, real estate agents, and service-based companies across India grow through measurable search, web, paid ads, and email marketing systems.
 
 ## Core Services
-- [SEO Services](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/seo-services.html): Technical SEO, on-page SEO, local "near me" SEO, Google Business Profile alignment, AEO, and GEO.
+- [SEO Services](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/seo-services.html): Technical SEO, on-page SEO, local search optimization, Google Business Profile alignment, AEO, and GEO.
 - [Web Design & Development](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/web-design-development.html): Mobile-first business websites, landing pages, e-commerce builds, and Core Web Vitals optimization.
 - [Social Media Marketing](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/social-media-marketing.html): Content calendars, Instagram/Facebook/LinkedIn strategy, and short-form video direction.
 - [Meta Ads Management](https://gouravkapoor4472-boop.github.io/g7digitalmarketing/meta-ads.html): Facebook and Instagram lead campaigns, Pixel tracking, and retargeting.

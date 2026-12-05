@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Conversion Rate Optimization illustration comparing clear CTA hierarchy and simplified enquiry form">
+  <rect width="640" height="360" rx="14" fill="#071120"/>
+  <rect x="24" y="24" width="592" height="312" rx="12" fill="#0D1E36" stroke="#1E3A5F"/>
+  <text x="46" y="54" fill="#93C5FD" font-family="Arial, sans-serif" font-size="12" font-weight="700">CONVERSION RATE OPTIMIZATION (CRO) CHECKLIST</text>
+  <!-- Funnel Visual Left -->
+  <polygon points="54,84 274,84 242,138 86,138" fill="#1E3A5F"/>
+  <text x="164" y="116" text-anchor="middle" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="11" font-weight="700">Clear Headline Value</text>
+  <polygon points="88,150 240,150 214,204 114,204" fill="#1D6BFF" fill-opacity="0.72"/>
+  <text x="164" y="182" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">Prominent Primary CTA</text>
+  <polygon points="116,216 212,216 192,272 136,272" fill="#2DD4BF"/>
+  <text x="164" y="248" text-anchor="middle" fill="#071120" font-family="Arial, sans-serif" font-size="11" font-weight="800">LEADS</text>
+
+  <!-- Right Form & Frictionless UX Card -->
+  <rect x="308" y="80" width="284" height="232" rx="10" fill="#FFFFFF"/>
+  <text x="328" y="110" fill="#0B0F17" font-family="Arial, sans-serif" font-size="13" font-weight="800">Low-Friction Enquiry Form</text>
+  <rect x="328" y="126" width="244" height="28" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="340" y="144" fill="#64748B" font-family="Arial, sans-serif" font-size="10">Name &amp; Business</text>
+  <rect x="328" y="164" width="244" height="28" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="340" y="182" fill="#64748B" font-family="Arial, sans-serif" font-size="10">Phone / WhatsApp + Service</text>
+  <rect x="328" y="206" width="244" height="36" rx="7" fill="#1D6BFF"/>
+  <text x="450" y="228" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">Book Free 15-Min Call &#8594;</text>
+  <rect x="328" y="256" width="244" height="36" rx="7" fill="#ECFDF5" stroke="#86EFAC"/>
+  <text x="450" y="278" text-anchor="middle" fill="#166534" font-family="Arial, sans-serif" font-size="10" font-weight="700">Instant WhatsApp Alternative</text>
+</svg>

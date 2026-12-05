@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" role="img" aria-label="Digital marketing dashboard showing SEO visibility, website analytics, paid advertising, and lead generation">
+  <rect width="800" height="540" rx="20" fill="#071120"/>
+  <rect x="18" y="18" width="764" height="504" rx="16" fill="#0B1B34" stroke="#3B82F6" stroke-opacity="0.32"/>
+  <!-- Top Window Bar -->
+  <circle cx="48" cy="46" r="5" fill="#60A5FA"/>
+  <circle cx="66" cy="46" r="5" fill="#93C5FD" fill-opacity="0.45"/>
+  <circle cx="84" cy="46" r="5" fill="#93C5FD" fill-opacity="0.25"/>
+  <text x="112" y="51" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">G7 GROWTH SYSTEM OVERVIEW</text>
+  <rect x="614" y="34" width="144" height="24" rx="12" fill="#1D6BFF" fill-opacity="0.24" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <text x="686" y="50" text-anchor="middle" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">BUILD · MARKET · GROW</text>
+
+  <!-- Panel 1: SEO Visibility (Top Left) -->
+  <rect x="38" y="76" width="352" height="202" rx="12" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="58" y="102" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">01 · SEO VISIBILITY</text>
+  <text x="58" y="126" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="17" font-weight="700">Search Rankings &amp; Indexing</text>
+  <path d="M58 242L108 218L158 224L210 188L264 172L318 148L364 132" fill="none" stroke="#1D6BFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 242L108 218L158 224L210 188L264 172L318 148L364 132V256H58Z" fill="#1D6BFF" fill-opacity="0.14"/>
+  <circle cx="210" cy="188" r="4.5" fill="#FFFFFF"/>
+  <circle cx="318" cy="148" r="4.5" fill="#FFFFFF"/>
+  <circle cx="364" cy="132" r="5.5" fill="#1D6BFF" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Panel 2: Website Analytics (Top Right) -->
+  <rect x="410" y="76" width="352" height="202" rx="12" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="430" y="102" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">02 · WEBSITE ANALYTICS</text>
+  <text x="430" y="126" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="17" font-weight="700">Speed, UX &amp; Engagement</text>
+  <rect x="430" y="148" width="148" height="106" rx="10" fill="#0E2A4D"/>
+  <circle cx="504" cy="192" r="28" fill="none" stroke="#1D6BFF" stroke-width="6"/>
+  <circle cx="504" cy="192" r="28" fill="none" stroke="#60A5FA" stroke-width="6" stroke-dasharray="132 176" stroke-linecap="round"/>
+  <text x="504" y="197" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">CWV</text>
+  <text x="504" y="238" text-anchor="middle" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11">Mobile First</text>
+  <rect x="594" y="148" width="148" height="48" rx="8" fill="#0E2A4D"/>
+  <rect x="610" y="164" width="84" height="7" rx="3.5" fill="#FFFFFF"/>
+  <rect x="610" y="178" width="112" height="5" rx="2.5" fill="#60A5FA"/>
+  <rect x="594" y="206" width="148" height="48" rx="8" fill="#0E2A4D"/>
+  <rect x="610" y="222" width="96" height="7" rx="3.5" fill="#FFFFFF"/>
+  <rect x="610" y="236" width="76" height="5" rx="2.5" fill="#93C5FD"/>
+
+  <!-- Panel 3: Paid Advertising (Bottom Left) -->
+  <rect x="38" y="298" width="352" height="202" rx="12" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="58" y="324" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">03 · PAID ADVERTISING</text>
+  <text x="58" y="348" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="17" font-weight="700">Google &amp; Meta Ads Targeting</text>
+  <rect x="58" y="370" width="312" height="28" rx="6" fill="#0E2A4D"/>
+  <rect x="64" y="376" width="210" height="16" rx="4" fill="#1D6BFF"/>
+  <text x="284" y="388" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="11">Search Intent</text>
+  <rect x="58" y="408" width="312" height="28" rx="6" fill="#0E2A4D"/>
+  <rect x="64" y="414" width="176" height="16" rx="4" fill="#3B82F6"/>
+  <text x="252" y="426" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="11">Meta Audience</text>
+  <rect x="58" y="446" width="312" height="28" rx="6" fill="#0E2A4D"/>
+  <rect x="64" y="452" width="140" height="16" rx="4" fill="#60A5FA"/>
+  <text x="216" y="464" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="11">Retargeting</text>
+
+  <!-- Panel 4: Lead Generation (Bottom Right) -->
+  <rect x="410" y="298" width="352" height="202" rx="12" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="430" y="324" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">04 · LEAD GENERATION</text>
+  <text x="430" y="348" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="17" font-weight="700">Tracked Calls &amp; Enquiries</text>
+  <rect x="430" y="370" width="312" height="44" rx="8" fill="#0E2A4D"/>
+  <circle cx="456" cy="392" r="10" fill="#16793D"/>
+  <path d="M451 392L455 396L462 388" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="478" y="384" width="160" height="7" rx="3.5" fill="#FFFFFF"/>
+  <rect x="478" y="396" width="110" height="5" rx="2.5" fill="#93C5FD"/>
+  <rect x="430" y="426" width="312" height="44" rx="8" fill="#0E2A4D"/>
+  <circle cx="456" cy="448" r="10" fill="#1D6BFF"/>
+  <path d="M451 448L455 452L462 444" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="478" y="440" width="144" height="7" rx="3.5" fill="#FFFFFF"/>
+  <rect x="478" y="452" width="126" height="5" rx="2.5" fill="#93C5FD"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Professional owned website hub versus rented social media profiles illustration">
+  <rect width="640" height="360" rx="14" fill="#071120"/>
+  <!-- Main Browser Frame -->
+  <rect x="34" y="34" width="380" height="292" rx="12" fill="#FFFFFF"/>
+  <rect x="34" y="34" width="380" height="34" rx="12" fill="#0E2A4D"/>
+  <circle cx="54" cy="51" r="4" fill="#60A5FA"/>
+  <circle cx="68" cy="51" r="4" fill="#93C5FD"/>
+  <text x="88" y="55" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10" font-weight="700">YOUR OWNED BUSINESS WEBSITE</text>
+  <rect x="54" y="86" width="210" height="14" rx="4" fill="#0B0F17"/>
+  <rect x="54" y="108" width="170" height="10" rx="4" fill="#475569"/>
+  <rect x="54" y="132" width="136" height="32" rx="7" fill="#1D6BFF"/>
+  <text x="122" y="152" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10" font-weight="700">Clear Enquiry CTA</text>
+  <rect x="54" y="182" width="160" height="58" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="68" y="206" fill="#0E2A4D" font-family="Arial, sans-serif" font-size="11" font-weight="700">Google Search Ready</text>
+  <text x="68" y="224" fill="#64748B" font-family="Arial, sans-serif" font-size="10">Technical SEO + Schema</text>
+  <rect x="228" y="182" width="166" height="58" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="242" y="206" fill="#0E2A4D" font-family="Arial, sans-serif" font-size="11" font-weight="700">Fast Mobile UX</text>
+  <text x="242" y="224" fill="#64748B" font-family="Arial, sans-serif" font-size="10">First-Impression Trust</text>
+  <rect x="54" y="256" width="340" height="50" rx="8" fill="#EFF6FF"/>
+  <text x="224" y="285" text-anchor="middle" fill="#1D4ED8" font-family="Arial, sans-serif" font-size="11" font-weight="700">100% Ownership · Analytics · Lead Capture</text>
+
+  <!-- Right Side Mobile Proof -->
+  <rect x="438" y="48" width="168" height="278" rx="18" fill="#0D1E36" stroke="#60A5FA" stroke-width="1.5"/>
+  <rect x="454" y="72" width="136" height="26" rx="6" fill="#10294B"/>
+  <text x="522" y="89" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10" font-weight="700">MOBILE TRUST</text>
+  <rect x="454" y="114" width="136" height="44" rx="8" fill="#081528"/>
+  <text x="466" y="140" fill="#93C5FD" font-family="Arial, sans-serif" font-size="10" font-weight="700">Services &amp; Process</text>
+  <rect x="454" y="170" width="136" height="44" rx="8" fill="#081528"/>
+  <text x="466" y="196" fill="#93C5FD" font-family="Arial, sans-serif" font-size="10" font-weight="700">Verified WhatsApp</text>
+  <rect x="454" y="226" width="136" height="44" rx="8" fill="#1D6BFF"/>
+  <text x="522" y="252" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">Request a Quote</text>
+</svg>

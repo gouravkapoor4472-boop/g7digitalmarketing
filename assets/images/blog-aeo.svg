@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Answer Engine Optimization illustration showing question query, direct answer card, and FAQ schema">
+  <rect width="640" height="360" rx="14" fill="#071120"/>
+  <rect x="24" y="24" width="592" height="312" rx="12" fill="#0D1E36" stroke="#1E3A5F"/>
+  <rect x="44" y="46" width="552" height="44" rx="22" fill="#FFFFFF"/>
+  <circle cx="70" cy="68" r="9" fill="none" stroke="#1D6BFF" stroke-width="2.5"/>
+  <line x1="77" y1="75" x2="83" y2="81" stroke="#1D6BFF" stroke-width="2.5"/>
+  <text x="98" y="73" fill="#0B0F17" font-family="Arial, sans-serif" font-size="13" font-weight="700">How does AEO help businesses appear in direct answers?</text>
+  <rect x="44" y="108" width="352" height="202" rx="10" fill="#10294B" stroke="#60A5FA" stroke-width="1.2"/>
+  <rect x="62" y="126" width="106" height="22" rx="11" fill="#1D6BFF"/>
+  <text x="115" y="141" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10" font-weight="700">DIRECT ANSWER</text>
+  <rect x="62" y="164" width="312" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="62" y="184" width="286" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="62" y="204" width="300" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="62" y="224" width="214" height="10" rx="5" fill="#60A5FA"/>
+  <rect x="62" y="256" width="144" height="34" rx="7" fill="#081528" stroke="#1E3A5F"/>
+  <text x="134" y="277" text-anchor="middle" fill="#93C5FD" font-family="Arial, sans-serif" font-size="10" font-weight="700">Concise Q&amp;A Block</text>
+  <rect x="218" y="256" width="156" height="34" rx="7" fill="#081528" stroke="#1E3A5F"/>
+  <text x="296" y="277" text-anchor="middle" fill="#93C5FD" font-family="Arial, sans-serif" font-size="10" font-weight="700">Verified Citation</text>
+  <rect x="414" y="108" width="182" height="202" rx="10" fill="#081528" stroke="#1E3A5F"/>
+  <text x="432" y="134" fill="#93C5FD" font-family="Arial, sans-serif" font-size="11" font-weight="700">AEO SIGNALS</text>
+  <rect x="432" y="152" width="146" height="38" rx="7" fill="#0F2340"/>
+  <text x="444" y="175" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">FAQPage JSON-LD</text>
+  <rect x="432" y="202" width="146" height="38" rx="7" fill="#0F2340"/>
+  <text x="444" y="225" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">Clean H2 Questions</text>
+  <rect x="432" y="252" width="146" height="38" rx="7" fill="#0F2340"/>
+  <text x="444" y="275" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">Factual Definitions</text>
+</svg>

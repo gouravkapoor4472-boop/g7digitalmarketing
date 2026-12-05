@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Google Ads Search Intent versus Meta Ads Social Discovery comparison illustration">
+  <rect width="640" height="360" rx="14" fill="#071120"/>
+  <!-- Left Card: Google Search Intent -->
+  <rect x="28" y="32" width="278" height="296" rx="12" fill="#0D1E36" stroke="#1E3A5F"/>
+  <rect x="46" y="50" width="120" height="22" rx="11" fill="#1D6BFF" fill-opacity="0.24"/>
+  <text x="106" y="65" text-anchor="middle" fill="#93C5FD" font-family="Arial, sans-serif" font-size="10" font-weight="700">GOOGLE ADS</text>
+  <text x="46" y="98" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="700">High-Intent Search</text>
+  <rect x="46" y="116" width="242" height="36" rx="8" fill="#FFFFFF"/>
+  <text x="60" y="138" fill="#0B0F17" font-family="Arial, sans-serif" font-size="11" font-weight="700">Active Buyer Search Query</text>
+  <rect x="46" y="168" width="242" height="44" rx="8" fill="#081528" stroke="#1E3A5F"/>
+  <text x="60" y="194" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="11">Exact &amp; Phrase Keywords</text>
+  <rect x="46" y="224" width="242" height="44" rx="8" fill="#081528" stroke="#1E3A5F"/>
+  <text x="60" y="250" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="11">Dedicated Landing Page</text>
+  <text x="46" y="302" fill="#60A5FA" font-family="Arial, sans-serif" font-size="11" font-weight="700">Best when demand already exists</text>
+
+  <!-- Right Card: Meta Feed Discovery -->
+  <rect x="334" y="32" width="278" height="296" rx="12" fill="#0D1E36" stroke="#1E3A5F"/>
+  <rect x="352" y="50" width="108" height="22" rx="11" fill="#0D9488" fill-opacity="0.24"/>
+  <text x="406" y="65" text-anchor="middle" fill="#5EEAD4" font-family="Arial, sans-serif" font-size="10" font-weight="700">META ADS</text>
+  <text x="352" y="98" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="700">Visual Discovery</text>
+  <rect x="352" y="116" width="242" height="72" rx="8" fill="#10294B" stroke="#2DD4BF"/>
+  <text x="473" y="146" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="12" font-weight="700">Reels &amp; Offer Creative</text>
+  <text x="473" y="166" text-anchor="middle" fill="#99F6E4" font-family="Arial, sans-serif" font-size="10">Instagram &amp; Facebook Feeds</text>
+  <rect x="352" y="202" width="242" height="66" rx="8" fill="#081528" stroke="#1E3A5F"/>
+  <text x="366" y="226" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="11">Local Radius &amp; Retargeting</text>
+  <text x="366" y="246" fill="#94A3B8" font-family="Arial, sans-serif" font-size="10">Instant Form + WhatsApp Lead</text>
+  <text x="352" y="302" fill="#5EEAD4" font-family="Arial, sans-serif" font-size="11" font-weight="700">Best for visual offers &amp; trials</text>
+</svg>

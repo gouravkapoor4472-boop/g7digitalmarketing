@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Google Search Ads campaign dashboard and keyword intent mockup">
+  <rect width="800" height="500" rx="18" fill="#071120"/>
+  <rect x="24" y="24" width="752" height="452" rx="14" fill="#0E2A4D" stroke="#60A5FA" stroke-opacity="0.3"/>
+  <!-- Search Ad SERP Preview Top -->
+  <rect x="46" y="46" width="708" height="176" rx="12" fill="#FFFFFF"/>
+  <rect x="70" y="66" width="420" height="30" rx="15" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <circle cx="88" cy="81" r="6" fill="none" stroke="#1D6BFF" stroke-width="2"/>
+  <rect x="106" y="77" width="180" height="8" rx="4" fill="#334155"/>
+  <rect x="70" y="114" width="66" height="16" rx="4" fill="#DBEAFE"/>
+  <text x="103" y="126" text-anchor="middle" fill="#1555D4" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700">SPONSORED</text>
+  <rect x="70" y="138" width="340" height="14" rx="4" fill="#1D6BFF"/>
+  <rect x="70" y="160" width="560" height="8" rx="4" fill="#475569"/>
+  <rect x="70" y="176" width="480" height="8" rx="4" fill="#64748B"/>
+  <rect x="70" y="196" width="104" height="12" rx="6" fill="#EFF5FF"/>
+  <rect x="184" y="196" width="104" height="12" rx="6" fill="#EFF5FF"/>
+  <rect x="298" y="196" width="104" height="12" rx="6" fill="#EFF5FF"/>
+
+  <!-- Bottom Split: Exact Match Keywords vs Negative Exclusions -->
+  <rect x="46" y="242" width="344" height="212" rx="12" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="68" y="272" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">HIGH-INTENT KEYWORD GROUPS</text>
+  <rect x="68" y="290" width="300" height="36" rx="8" fill="#0E2A4D"/>
+  <rect x="84" y="304" width="176" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="304" y="304" width="48" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="68" y="338" width="300" height="36" rx="8" fill="#0E2A4D"/>
+  <rect x="84" y="352" width="194" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="304" y="352" width="48" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="68" y="386" width="300" height="36" rx="8" fill="#0E2A4D"/>
+  <rect x="84" y="400" width="152" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="304" y="400" width="48" height="8" rx="4" fill="#16793D"/>
+
+  <rect x="410" y="242" width="344" height="212" rx="12" fill="#071120" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="432" y="272" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">CONVERSION TRACKING &amp; FILTERING</text>
+  <rect x="432" y="292" width="142" height="68" rx="10" fill="#0E2A4D"/>
+  <rect x="448" y="312" width="76" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="448" y="332" width="106" height="14" rx="5" fill="#FFFFFF"/>
+  <rect x="590" y="292" width="142" height="68" rx="10" fill="#0E2A4D"/>
+  <rect x="606" y="312" width="84" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="606" y="332" width="100" height="14" rx="5" fill="#60A5FA"/>
+  <rect x="432" y="376" width="300" height="54" rx="10" fill="#0E2A4D"/>
+  <rect x="448" y="394" width="148" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="448" y="408" width="210" height="6" rx="3" fill="#CBD5E1" fill-opacity="0.55"/>
+</svg>
